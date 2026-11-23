@@ -1,0 +1,11 @@
+add_executable(decaf_tests test_main.cpp)
+target_link_libraries(decaf_tests PRIVATE decaf_core)
+decaf_enable_warnings(decaf_tests)
+
+add_test(NAME decaf_unit COMMAND decaf_tests)
+add_test(NAME decaf_scan_sum COMMAND decaf -t scan ${CMAKE_CURRENT_SOURCE_DIR}/sum.decaf)
+add_test(NAME decaf_parse_sum COMMAND decaf -t parse ${CMAKE_CURRENT_SOURCE_DIR}/sum.decaf)
+add_test(NAME decaf_reject_syntax COMMAND decaf -t parse ${CMAKE_CURRENT_SOURCE_DIR}/invalid/syntax_error.decaf)
+set_tests_properties(decaf_reject_syntax PROPERTIES WILL_FAIL TRUE)
+add_test(NAME decaf_reject_lexical COMMAND decaf -t scan ${CMAKE_CURRENT_SOURCE_DIR}/invalid/lexical_error.decaf)
+set_tests_properties(decaf_reject_lexical PROPERTIES WILL_FAIL TRUE)

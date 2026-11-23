@@ -1,7 +1,19 @@
 #include "parser.hpp"
+
 #include <map>
-#include <stdexcept>
 #include <utility>
+
+ParseError::ParseError(Diagnostic diagnostic)
+    : std::runtime_error(diagnostic.message), diagnostic_(std::move(diagnostic)) {}
+
+const Diagnostic& ParseError::diagnostic() const {
+    return diagnostic_;
+}
+
+void printTree(std::ostream& out, const Node& node, std::size_t depth) {
+    out << std::string(depth * 2, ' ') << node.label << '\n';
+    for (const auto& child : node.children) printTree(out, child, depth + 1);
+}
 
 namespace {
 class Parser {
@@ -16,8 +28,9 @@ class Parser {
         return true;
     }
     [[noreturn]] void expected(const std::string& what) const {
-        auto actual = here().kind == "EOF" ? "end of file" : "'" + here().text + "'";
-        throw std::runtime_error(here().position() + ": expected " + what + ", got " + actual);
+        auto actual = here().kind == "EOF" ? std::string("end of file") : "'" + here().text + "'";
+        throw ParseError({here().line, here().column, here().offset,
+                          "expected " + what + ", got " + actual});
     }
     void require(const std::string& text) {
         if (!accept(text)) expected("'" + text + "'");
