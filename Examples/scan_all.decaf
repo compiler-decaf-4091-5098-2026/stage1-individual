@@ -1,0 +1,30 @@
+import printf;
+int values[4], count;
+long total;
+bool ready;
+
+void main() {
+    int i;
+    count = 'A';
+    total = 0x2AL;
+    ready = true;
+    for (i = 0; i < len(values); i++) {
+        values[i] = (count + i) * 2 - 1;
+        values[i] += 1;
+        values[i] -= 1;
+        values[i] *= 2;
+        values[i] /= 2;
+        values[i] %= 3;
+        if (i <= 2 && i != 1 || !ready) {
+            continue;
+        } else {
+            break;
+        }
+    }
+    while (count > 0 && count >= 1 && total == long(count / 2 % 3)) {
+        count--;
+        ready = false;
+    }
+    printf("done\n", count);
+    return;
+}

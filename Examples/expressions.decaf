@@ -1,0 +1,9 @@
+void main() {
+    int x;
+    long hex;
+    // Multiplication binds before addition.
+    x = 1 + 2 * 3;
+    /* The suffix L makes this
+       a hexadecimal long literal. */
+    hex = 0x2AL;
+}

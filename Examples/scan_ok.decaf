@@ -1,0 +1,7 @@
+// Comments are skipped; keyword matching is case-sensitive.
+void main() {
+    long IF;
+    IF = 0x2AL;
+    /* The escape represents one character. */
+    putchar('\n');
+}
