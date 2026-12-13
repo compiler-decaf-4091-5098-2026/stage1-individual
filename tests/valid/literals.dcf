@@ -1,0 +1,13 @@
+import printf;
+
+/* Numbers, characters and strings */
+void main() {
+    int a, b;
+    long c;
+    bool ok;
+    a = 'A';
+    b = 0x1F;
+    c = long(a) + 0xABL - 42L;
+    ok = true && !false;
+    printf("%d\t%d\n", int(c), '\n');
+}

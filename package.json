@@ -1,0 +1,15 @@
+{
+  "name": "decaf-stage1",
+  "private": true,
+  "scripts": {
+    "build": "./build.sh",
+    "test": "npm run build && node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.41",
+    "typescript": "5.9.3"
+  }
+}
