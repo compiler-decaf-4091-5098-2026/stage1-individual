@@ -1,0 +1,4 @@
+4:17 integer literal '9223372036854775808' is out of range for type 'int'
+5:17 integer literal '999999999999999999999999' does not fit into a 64-bit signed integer
+6:17 integer literal '0xFFFFFFFFFFFFFFFF' is out of range for type 'int'
+7:17 integer literal '-9223372036854775809' is out of range for type 'int'

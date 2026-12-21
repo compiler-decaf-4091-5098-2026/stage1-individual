@@ -1,0 +1,7 @@
+// A negative array size is rejected at run time.
+class Main {
+    static void main() {
+        int count = -2;
+        int[] values = new int[count];
+    }
+}

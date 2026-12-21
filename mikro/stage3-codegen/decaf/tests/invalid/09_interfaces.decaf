@@ -1,0 +1,23 @@
+// Interface implementation checks.
+interface Shape {
+    int area();
+    void draw();
+}
+
+class MissingDraw implements Shape {
+    int area() { return 0; }        // draw() is not implemented
+}
+
+class WrongSignature implements Shape {
+    int area(int scale) { return 0; }  // parameter list differs
+    void draw() { }
+}
+
+class StaticImpl implements Shape {
+    static int area() { return 0; }    // static methods cannot implement
+    void draw() { }
+}
+
+class Main {
+    static void main() { }
+}

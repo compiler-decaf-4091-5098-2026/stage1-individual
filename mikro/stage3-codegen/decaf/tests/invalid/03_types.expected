@@ -1,0 +1,12 @@
+3:5 type 'void' is not allowed here
+4:5 unknown type 'Unknown'
+5:12 type 'void' is not allowed here
+6:5 array of 'void' is not allowed
+11:1 unknown super class 'Nope'
+12:1 unknown interface 'Missing'
+16:9 type 'void' is not allowed here
+18:17 cannot initialize variable 'i' of type int with a value of type A
+19:20 cannot initialize variable 's' of type string with a value of type A
+20:15 class 'A' has no constructor, so 'new A()' takes no arguments
+23:9 interface 'I' cannot be used as a type; only classes can be instantiated and passed as values
+24:18 cannot initialize variable 'b' of type bool with a value of type int

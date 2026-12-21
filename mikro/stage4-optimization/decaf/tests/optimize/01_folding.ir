@@ -1,0 +1,30 @@
+=== OPT ===
+folded constants: 7
+simplified conditions: 2
+removed statements: 2
+
+=== IR ===
+Import printf
+Class Main (instance size 0)
+  method void main() [static] frameSlots=5
+    Block
+      VarDecl a : int slot=0
+        IntLit [type=int] 7 => 7
+      VarDecl b : int slot=1
+        IntLit [type=int] 3 => 3
+      VarDecl c : int slot=2
+        IntLit [type=int] 3 => 3
+      VarDecl ok : bool slot=3
+        BoolLit [type=bool] true
+      VarDecl n : int slot=4
+        IntLit [type=int] 0 => 0
+      ExprStmt
+        Call [type=int] external printf argc=6
+          StrLit [type=string] "a=%d b=%d c=%d ok=%d n=%d
+"
+          Var [type=int] a (kind 0)
+          Var [type=int] b (kind 0)
+          Var [type=int] c (kind 0)
+          Var [type=bool] ok (kind 0)
+          Var [type=int] n (kind 0)
+Entry point: Main.main()

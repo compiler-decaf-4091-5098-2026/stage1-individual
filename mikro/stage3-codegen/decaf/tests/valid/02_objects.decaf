@@ -1,0 +1,94 @@
+import printf;
+
+// Inheritance, interfaces, constructors, static members, arrays of objects and
+// strings, char literals, hexadecimal literals and unary-minus folding.
+interface Named {
+    string getName();
+    int size();
+}
+
+class Base {
+    int id;
+    static int created;
+
+    Base(int id) {
+        this.id = id;
+        created = created + 1;
+    }
+
+    int getId() {
+        return id;
+    }
+}
+
+class Item extends Base implements Named {
+    string label;
+    int weight;
+
+    Item(int id, string label, int weight) {
+        this.id = id;
+        this.label = label;
+        this.weight = weight;
+    }
+
+    string getName() {
+        return label;
+    }
+
+    int size() {
+        return weight;
+    }
+
+    static int total(Item[] items, int n) {
+        int sum = 0;
+        for (int i = 0; i < n; i = i + 1) {
+            sum = sum + items[i].size();
+        }
+        return sum;
+    }
+}
+
+class Util {
+    static int abs(int v) {
+        if (v < 0) return -v;
+        return v;
+    }
+
+    static int max(int a, int b) {
+        if (a > b) return a;
+        return b;
+    }
+}
+
+class Main {
+    static void main() {
+        Item[] items = new Item[3];
+        items[0] = new Item(1, "one", 10);
+        items[1] = new Item(2, "two", 20);
+        items[2] = new Item(3, "three", 30);
+
+        int total = Item.total(items, 3);
+        int minimum = -9223372036854775808;
+        int hex = 0x2A;
+        int letter = 'A';
+
+        string s = items[1].getName();
+        bool same = s == "two";
+        bool notSame = s != "three";
+        Item nothing = null;
+        bool isNull = nothing == null;
+
+        printf("total=%d hex=%d letter=%d same=%d notSame=%d isNull=%d\n",
+               total, hex, letter, same, notSame, isNull);
+        printf("abs=%d max=%d created=%d minIsNegative=%d\n",
+               Util.abs(-7), Util.max(3, 9), Base.created, minimum < 0);
+
+        int[] squares = new int[4];
+        int k = 0;
+        while (k < 4) {
+            squares[k] = k * k;
+            k = k + 1;
+        }
+        printf("squares=%d,%d,%d,%d\n", squares[0], squares[1], squares[2], squares[3]);
+    }
+}

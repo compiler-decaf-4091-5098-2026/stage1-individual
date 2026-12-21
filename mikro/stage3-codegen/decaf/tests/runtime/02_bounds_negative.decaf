@@ -1,0 +1,7 @@
+// Negative array indices must be caught at run time (exit code 1).
+class Main {
+    static void main() {
+        int[] values = new int[3];
+        values[-1] = 7;
+    }
+}

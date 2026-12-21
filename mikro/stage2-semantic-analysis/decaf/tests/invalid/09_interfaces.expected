@@ -1,0 +1,3 @@
+7:1 class 'MissingDraw' does not implement method 'draw' declared in interface 'Shape'
+12:9 signature of method 'area' in class 'WrongSignature' does not match its declaration in interface 'Shape'
+17:16 method 'area' implementing interface 'Shape' must be an instance method

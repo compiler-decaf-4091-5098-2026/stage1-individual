@@ -1,0 +1,8 @@
+class A {
+    void f() {
+        int x;
+        x = 1 + 2 * 3;
+        x = (1 + 2) * 3;
+        x = -x + !true;
+    }
+}

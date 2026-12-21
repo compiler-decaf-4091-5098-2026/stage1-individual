@@ -1,0 +1,21 @@
+// Miscellaneous name resolution errors.
+import printf;
+
+class A {
+    int value;
+
+    int m() {
+        return 0;
+    }
+
+    static void main() {
+        undeclared = 3;        // undeclared identifier
+        A = null;              // class name used as a value
+        m = 1;                 // method name used as a value
+        printf = 2;            // imported function used as a value
+        int x = 0;
+        int x = 1;             // duplicate local in the same scope
+        int y = A;             // class name used as an expression
+        string s = A;
+    }
+}

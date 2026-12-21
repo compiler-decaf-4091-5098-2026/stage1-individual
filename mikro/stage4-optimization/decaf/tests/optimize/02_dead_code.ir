@@ -1,0 +1,33 @@
+=== OPT ===
+folded constants: 2
+simplified conditions: 1
+removed statements: 1
+
+=== IR ===
+Import printf
+Class Main (instance size 0)
+  method int f(x : int) [static] frameSlots=1
+    Block
+      Return
+        Binary [type=int] op '+'
+          Var [type=int] x (kind 1)
+          IntLit [type=int] 1 => 1
+  method void main() [static] frameSlots=2
+    Block
+      VarDecl y : int slot=0
+        IntLit [type=int] 2 => 2
+      VarDecl z : int slot=1
+        Var [type=int] y (kind 0)
+      ExprStmt
+        Call [type=int] external printf argc=1
+          StrLit [type=string] "yes
+"
+      ExprStmt
+        Call [type=int] external printf argc=4
+          StrLit [type=string] "y=%d z=%d f=%d
+"
+          Var [type=int] y (kind 0)
+          Var [type=int] z (kind 0)
+          Call [type=int] Main.f argc=1 (static)
+            IntLit [type=int] 1 => 1
+Entry point: Main.main()

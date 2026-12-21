@@ -1,0 +1,10 @@
+// Lexical errors that must be reported without aborting the scan.
+class Main {
+    static void main() {
+        int a = 1 & 2;
+        int b = 3 | 4;
+        string s = "unterminated;
+        int c = 5;
+        /* an unterminated block comment
+    }
+}

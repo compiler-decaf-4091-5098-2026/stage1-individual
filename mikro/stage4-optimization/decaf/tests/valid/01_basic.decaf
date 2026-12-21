@@ -1,0 +1,69 @@
+import printf;
+
+interface Shape {
+    int area();
+    string name();
+}
+
+class Point {
+    int x;
+    int y;
+
+    Point(int a, int b) {
+        x = a;
+        y = b;
+    }
+
+    int sum() {
+        return x + y;
+    }
+}
+
+class Rect extends Point implements Shape {
+    int w;
+    int h;
+
+    Rect(int x, int y, int w, int h) {
+        this.x = x;
+        this.y = y;
+        this.w = w;
+        this.h = h;
+    }
+
+    int area() {
+        return w * h;
+    }
+
+    string name() {
+        return "rect";
+    }
+
+    static int twice(int v) {
+        return v * 2;
+    }
+}
+
+class Main {
+    static int counter;
+
+    static void main() {
+        Point p = new Point(1, 2);
+        int s = p.sum();
+        Rect r = new Rect(0, 0, 3, 4);
+        s = s + r.area();
+        int[] values = new int[5];
+        values[0] = s;
+        for (int i = 0; i < 5; i = i + 1) {
+            values[i] = i * i;
+        }
+        bool ok = (s > 0) && (values[3] == 9) || false;
+        printf("s=%d ok=%d twice=%d\n", s, ok, Rect.twice(s));
+        while (s < 20) {
+            s = s + 1;
+            if (s == 17) continue;
+            if (s == 19) break;
+        }
+        counter = counter + 1;
+        return;
+    }
+}

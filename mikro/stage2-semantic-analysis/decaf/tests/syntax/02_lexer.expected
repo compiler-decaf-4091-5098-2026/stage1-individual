@@ -1,0 +1,9 @@
+4:19 unexpected '&'; did you mean '&&'?
+4:19 expected ';' after variable declaration (got '&', Error)
+5:19 unexpected '|'; did you mean '||'?
+5:19 expected ';' after variable declaration (got '|', Error)
+6:20 unterminated string literal
+6:20 expected an expression (got 'unterminated;', Error)
+8:9 unterminated block comment
+11:1 expected '}' closing block (got '', Eof)
+11:1 expected '}' closing class body (got '', Eof)

@@ -1,0 +1,37 @@
+import printf;
+
+// Strings, character literals, null and short-circuit evaluation with side
+// effects.
+class Main {
+    static int calls;
+
+    static bool bump(bool value) {
+        calls = calls + 1;
+        return value;
+    }
+
+    static void main() {
+        string a = "hello";
+        string b = "hello";
+        string c = "world";
+        printf("eq=%d ne=%d null=%d\n", a == b, a != c, a == null);
+
+        int letter = 'A' + 1;
+        printf("char=%d\n", letter);
+
+        string empty = null;
+        printf("isnull=%d\n", empty == null);
+
+        calls = 0;
+        bool x = false && bump(true);
+        printf("and calls=%d x=%d\n", calls, x);
+
+        calls = 0;
+        bool y = true || bump(false);
+        printf("or calls=%d y=%d\n", calls, y);
+
+        calls = 0;
+        bool z = true && bump(false);
+        printf("and2 calls=%d z=%d\n", calls, z);
+    }
+}

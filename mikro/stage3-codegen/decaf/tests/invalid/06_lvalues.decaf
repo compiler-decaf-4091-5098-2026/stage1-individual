@@ -1,0 +1,26 @@
+// Assignment target and lvalue errors.
+class A {
+    int f;
+    static int sf;
+
+    int m() {
+        return f;
+    }
+
+    static void main() {
+        A a = new A();
+        a.m() = 5;          // call is not a location
+        5 = 6;              // literal is not a location
+        this = a;           // this is not assignable
+        int i = 0;
+        i[0] = 1;           // int is not an array
+        int[] arr = new int[2];
+        arr["x"] = 1;       // index must be int
+        a.f = "s";          // type mismatch
+        A.sf = 1;           // legal: static field through the class name
+        a.sf = 2;           // static field through an object
+        A.f = 1;            // instance field through the class name
+        a.f;                // legal field read
+        int s = a.sf;       // static field read through an object
+    }
+}

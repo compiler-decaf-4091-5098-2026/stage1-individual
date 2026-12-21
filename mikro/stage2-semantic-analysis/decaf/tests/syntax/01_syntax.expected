@@ -1,0 +1,5 @@
+6:5 expected ';' after field declaration (got 'void', KwVoid)
+7:17 expected an expression (got ';', Semi)
+11:17 expected an expression (got ';', Semi)
+15:18 expected ')' after condition (got '{', LBrace)
+22:9 expected ';' after variable declaration (got 'int', KwInt)

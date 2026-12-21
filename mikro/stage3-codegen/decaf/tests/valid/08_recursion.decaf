@@ -1,0 +1,30 @@
+import printf;
+
+// Recursion and many-argument calls (arguments beyond the sixth go on the stack).
+class Main {
+    static int fact(int n) {
+        if (n <= 1) return 1;
+        return n * fact(n - 1);
+    }
+
+    static int fib(int n) {
+        if (n < 2) return n;
+        return fib(n - 1) + fib(n - 2);
+    }
+
+    static int ack(int m, int n) {
+        if (m == 0) return n + 1;
+        if (n == 0) return ack(m - 1, 1);
+        return ack(m - 1, ack(m, n - 1));
+    }
+
+    static int sum8(int a, int b, int c, int d, int e, int f, int g, int h) {
+        return a + b + c + d + e + f + g + h;
+    }
+
+    static void main() {
+        printf("fact=%d fib=%d ack=%d\n", fact(6), fib(10), ack(2, 3));
+        printf("sum8=%d\n", sum8(1, 2, 3, 4, 5, 6, 7, 8));
+        printf("%d %d %d %d %d %d %d %d %d %d\n", 1, 2, 3, 4, 5, 6, 7, 8, 9, 10);
+    }
+}

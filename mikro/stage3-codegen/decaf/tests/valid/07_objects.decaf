@@ -1,0 +1,63 @@
+import printf;
+
+// Objects: constructors, linked structures, static fields and inherited methods.
+class Node {
+    int value;
+    Node next;
+
+    Node(int value) {
+        this.value = value;
+        this.next = null;
+    }
+
+    int get() {
+        return value;
+    }
+
+    Node append(int value) {
+        Node fresh = new Node(value);
+        fresh.next = this;
+        return fresh;
+    }
+
+    static int length(Node head) {
+        int count = 0;
+        Node current = head;
+        while (current != null) {
+            count = count + 1;
+            current = current.next;
+        }
+        return count;
+    }
+}
+
+class Counter {
+    static int total;
+    int id;
+
+    Counter() {
+        total = total + 1;
+        id = total;
+    }
+
+    static int getTotal() {
+        return total;
+    }
+}
+
+class Main {
+    static void main() {
+        Node list = new Node(1);
+        list = list.append(2);
+        list = list.append(3);
+        printf("len=%d head=%d next=%d\n", Node.length(list), list.get(), list.next.get());
+
+        Counter a = new Counter();
+        Counter b = new Counter();
+        Counter c = new Counter();
+        printf("ids=%d,%d,%d total=%d\n", a.id, b.id, c.id, Counter.getTotal());
+
+        Counter d = new Counter();
+        printf("total2=%d\n", Counter.total);
+    }
+}

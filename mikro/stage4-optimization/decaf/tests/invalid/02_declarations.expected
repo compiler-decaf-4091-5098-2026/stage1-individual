@@ -1,0 +1,9 @@
+4:9 field 'v' is already declared in class 'A'
+5:19 duplicate parameter name 'a' in method 'f'
+7:9 method 'g' is already declared in class 'A' or inherited; overriding and overloading are not supported
+11:9 field 'v' is already inherited from 'A'
+12:9 method 'g' is already declared in class 'B' or inherited; overriding and overloading are not supported
+15:1 redefinition of 'A' in the global scope
+21:1 redefinition of 'I' in the global scope
+25:1 class 'C' cannot implement class 'A'; only interfaces may be implemented
+26:1 class 'D' cannot extend interface 'I'

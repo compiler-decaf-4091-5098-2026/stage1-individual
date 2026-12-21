@@ -1,0 +1,27 @@
+// Type errors.
+class A {
+    void vf;                  // field of type void
+    Unknown u;                // unknown type
+    void m(void p) { }        // parameter of type void
+    void[] arr;               // array of void
+}
+
+interface I { int q(); }
+
+class C extends Nope { }      // unknown super class
+class E implements Missing { } // unknown interface
+
+class Main {
+    static void main() {
+        void x;               // variable of type void
+        A a = null;
+        int i = new A();      // object assigned to int
+        string s = a;         // object assigned to string
+        A q = new A(1, 2);    // class has no constructor
+        A[] list = new A[3];
+        list[0] = a;
+        I obj = new C();      // interface used as a type
+        bool b = 1;           // int assigned to bool
+        a.vf = 1;
+    }
+}

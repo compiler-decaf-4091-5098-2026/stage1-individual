@@ -1,0 +1,6 @@
+add=10 sub=4 mul=21 div=2 mod=1
+ndiv=-2 nmod=-1
+odd_sum=25
+acc=6 j=4
+logic=0,1,1,1
+prec=5

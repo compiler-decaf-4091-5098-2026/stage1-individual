@@ -1,0 +1,16 @@
+import printf;
+
+// Dead code after return, a constant branch and algebraic identities.
+class Main {
+    static int f(int x) {
+        return x + 1;
+        printf("never\n");
+    }
+
+    static void main() {
+        int y = 5 * 0 + 2;          // 2
+        int z = y + 0;              // y
+        if (true) printf("yes\n"); else printf("no\n");
+        printf("y=%d z=%d f=%d\n", y, z, f(1));
+    }
+}

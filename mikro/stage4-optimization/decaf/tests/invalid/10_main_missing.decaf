@@ -1,0 +1,9 @@
+// Entry point checks: this program has no 'static void main()'.
+class Helper {
+    static int compute() { return 42; }
+}
+
+class Other {
+    static void main(int argument) { }   // wrong signature, not an entry point
+    void main() { }                      // instance method, not an entry point
+}

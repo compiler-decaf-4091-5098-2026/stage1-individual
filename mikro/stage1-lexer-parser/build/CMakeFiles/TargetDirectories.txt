@@ -1,0 +1,3 @@
+C:/Users/TheChosenOne/Desktop/trr/build/CMakeFiles/decaf.dir
+C:/Users/TheChosenOne/Desktop/trr/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/TheChosenOne/Desktop/trr/build/CMakeFiles/ZERO_CHECK.dir

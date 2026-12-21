@@ -1,0 +1,57 @@
+import printf;
+
+// Upcasts, interfaces, static fields reached through the class name, string
+// comparison, null and methods returning references.
+interface Animal {
+    string sound();
+    int legs();
+}
+
+interface Pet {
+    string owner();
+}
+
+class Creature {
+    string name;
+
+    Creature(string name) {
+        this.name = name;
+    }
+
+    string describe() {
+        return name;
+    }
+}
+
+class Dog extends Creature implements Animal, Pet {
+    string master;
+
+    Dog(string name, string master) {
+        this.name = name;
+        this.master = master;
+    }
+
+    string sound() {
+        return "woof";
+    }
+
+    int legs() {
+        return 4;
+    }
+
+    string owner() {
+        return master;
+    }
+
+    static Dog adopted(string name, string master) {
+        return new Dog(name, master);
+    }
+}
+
+class Main {
+    static void main() {
+        Dog dog = Dog.adopted("Rex", "Alice");
+        Creature creature = dog;          // implicit upcast
+        printf("name=%s owner=%s\n", creature.describe(), dog.owner());
+    }
+}

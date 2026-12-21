@@ -1,0 +1,8 @@
+// Reading past the end of an array must be caught at run time (exit code 1).
+class Main {
+    static void main() {
+        int[] values = new int[2];
+        int index = 2;
+        int value = values[index];
+    }
+}

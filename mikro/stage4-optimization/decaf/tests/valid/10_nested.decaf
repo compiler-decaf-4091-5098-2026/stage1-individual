@@ -1,0 +1,42 @@
+import printf;
+
+// Nested object fields and field updates through references.
+class Point {
+    int x;
+    int y;
+
+    Point(int x, int y) {
+        this.x = x;
+        this.y = y;
+    }
+
+    int sum() {
+        return x + y;
+    }
+}
+
+class Line {
+    Point a;
+    Point b;
+
+    Line(Point a, Point b) {
+        this.a = a;
+        this.b = b;
+    }
+
+    int lengthSquared() {
+        int dx = b.x - a.x;
+        int dy = b.y - a.y;
+        return dx * dx + dy * dy;
+    }
+}
+
+class Main {
+    static void main() {
+        Line line = new Line(new Point(1, 2), new Point(4, 6));
+        printf("len2=%d sum=%d\n", line.lengthSquared(), line.a.sum() + line.b.sum());
+
+        line.a.x = 10;
+        printf("x=%d len2b=%d\n", line.a.x, line.lengthSquared());
+    }
+}

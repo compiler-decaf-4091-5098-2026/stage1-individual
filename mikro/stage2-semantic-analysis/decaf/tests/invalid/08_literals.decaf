@@ -1,0 +1,11 @@
+// Integer literal range checks.
+class Main {
+    static void main() {
+        int a = 9223372036854775808;         // 2^63 does not fit into int
+        int b = 999999999999999999999999;    // overflow while scanning the value
+        int c = 0xFFFFFFFFFFFFFFFF;          // hexadecimal out of range
+        int d = -9223372036854775809;        // negative out of range
+        int ok = -9223372036854775808;       // the minimum int is legal
+        int hex = 0x2A;                      // a legal hexadecimal literal
+    }
+}

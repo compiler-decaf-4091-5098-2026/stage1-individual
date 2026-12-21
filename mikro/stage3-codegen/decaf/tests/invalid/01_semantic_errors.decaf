@@ -1,0 +1,42 @@
+// This program contains several independent semantic errors on purpose.
+class A {
+    int x;
+    int x;              // duplicate field
+
+    void f(int a, int a) {   // duplicate parameter
+        int y;
+        int y;          // duplicate local
+        z = 1;          // undeclared identifier, also not a location
+        this = 5;       // cannot assign to this
+        y = 1 + true;   // type mismatch in '+'
+        if (x) return;  // condition is not bool
+        while (1) break; // condition is not bool
+    }
+
+    int g() {
+        return;         // missing return value
+    }
+
+    void h() {
+        return 1;       // void method returns a value
+        break;          // break outside loop
+    }
+
+    static void s() {
+        x = 1;          // instance field in static method
+        f();            // instance method from static method
+    }
+}
+
+class B {
+    void m() {
+        A a = new A();
+        a.missing();    // unknown method
+        a.x = "text";   // type mismatch in assignment
+        int[] arr = new int[-1];  // array size must be positive
+    }
+}
+
+class NoMain {
+    int notMain() { return 0; }
+}

@@ -1,0 +1,8 @@
+// More than one entry point.
+class First {
+    static void main() { }
+}
+
+class Second {
+    static void main() { }
+}

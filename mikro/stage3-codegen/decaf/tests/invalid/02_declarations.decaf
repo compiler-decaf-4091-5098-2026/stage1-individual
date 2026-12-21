@@ -1,0 +1,30 @@
+// Global and member scope violations.
+class A {
+    int v;
+    int v;                    // duplicate field
+    void f(int a, int a) { }  // duplicate parameter
+    int g() { return 0; }
+    int g() { return 1; }     // duplicate method in the same class
+}
+
+class B extends A {
+    int v;                    // hides an inherited field
+    int g() { return 2; }     // overriding is not supported
+}
+
+class A { }                   // duplicate class name
+
+interface I {
+    int m();
+}
+
+interface I {
+    int n();
+}
+
+class C implements A { }      // a class cannot be implemented
+class D extends I { }         // a class cannot extend an interface
+
+class Main {
+    static void main() { }
+}

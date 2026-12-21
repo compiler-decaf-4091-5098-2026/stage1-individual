@@ -1,0 +1,12 @@
+16:9 static method 'stat' must be called through its class name
+17:9 instance method 'inst' cannot be called without an object
+18:9 class 'A' has no method 'missing'
+19:9 call of method 'add': expected 2 argument(s), got 1
+20:9 call of method 'add': expected 2 argument(s), got 3
+21:18 call of method 'add': argument 2 has type bool, expected int
+22:20 call of method 'takesInt': argument 1 has type string, expected int
+23:17 an expression of type 'void' cannot be used as an initializer
+24:17 function 'printf' cannot be used as a value; call it instead
+25:9 'a' is a variable, not a method; it cannot be called
+26:17 call to undeclared method 'A'
+27:9 class 'A' has no method 'unknownStatic'

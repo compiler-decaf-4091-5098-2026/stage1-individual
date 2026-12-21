@@ -1,0 +1,8 @@
+// A zero-sized array request is rejected at run time.
+class Main {
+    static void main() {
+        int count = 0;
+        int[] values = new int[count];
+        values[0] = 1;
+    }
+}

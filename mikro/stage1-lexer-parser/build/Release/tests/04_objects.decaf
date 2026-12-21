@@ -1,0 +1,22 @@
+class Point extends Object {
+    int x;
+    int y;
+
+    static Point make(int a, int b) {
+        Point p = new Point(a, b);
+        return p;
+    }
+
+    int sum() {
+        return x + y;
+    }
+}
+
+class A {
+    void f() {
+        Point p = Point.make(1, 2);
+        int s = p.sum();
+        int[] arr = new int[5];
+        arr[0] = s;
+    }
+}

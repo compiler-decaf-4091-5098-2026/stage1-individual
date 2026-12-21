@@ -1,0 +1,6 @@
+eq=1 ne=1 null=0
+char=66
+isnull=1
+and calls=0 x=0
+or calls=0 y=1
+and2 calls=1 z=0

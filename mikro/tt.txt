@@ -1,0 +1,4 @@
+/tool/decaf -t ir  tests/valid/08_recursion.decaf | head -n 20
+/tool/decaf -t cfg tests/valid/08_recursion.decaf | head -n 18
+/tool/decaf -S tests/valid/08_recursion.decaf -o /tmp/p.s
+gcc -o /tmp/p /tmp/p.s && /tmp/p

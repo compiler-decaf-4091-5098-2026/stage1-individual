@@ -1,0 +1,10 @@
+4:16 returned value has type bool but method 'f' must return int
+8:9 method 'g' must return a value of type int
+12:9 method 'h' has return type void and must not return a value
+13:9 'break' is only allowed inside a loop
+14:9 'continue' is only allowed inside a loop
+18:13 condition of 'if' must have type bool, got int
+19:16 condition of 'while' must have type bool, got string
+20:25 condition of 'for' must have type bool, got int
+21:27 array size must be greater than zero
+22:27 array size must be greater than zero

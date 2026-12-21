@@ -1,0 +1,43 @@
+import printf;
+
+// Nested calls inside expressions keep the stack 16-byte aligned, so libc calls
+// (printf, strcmp) must work even when an operand is already pushed.
+class Box {
+    int value;
+
+    Box(int value) {
+        this.value = value;
+    }
+
+    int get() {
+        return value;
+    }
+
+    Box self() {
+        return this;
+    }
+}
+
+class Main {
+    static int inc(int x) {
+        return x + 1;
+    }
+
+    static void main() {
+        int r = inc(1) + inc(2) * inc(3) - inc(4) / inc(2);
+        printf("r=%d\n", r);
+
+        string a = "abc";
+        string b = "abd";
+        bool eq = (a == b) || (a == "abc");
+        printf("eq=%d\n", eq);
+
+        int n = inc(2);
+        int[] values = new int[inc(n)];
+        values[0] = inc(41);
+        printf("value=%d count=%d\n", values[0], n);
+
+        Box box = new Box(7);
+        printf("chain=%d,%d\n", box.self().get(), new Box(inc(10)).get());
+    }
+}

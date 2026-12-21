@@ -1,0 +1,7 @@
+12:9 use of undeclared identifier 'undeclared'
+13:9 class name 'A' cannot be used as a value
+14:9 method 'm' cannot be used as a value; call it instead
+15:9 function 'printf' cannot be used as a value; call it instead
+17:9 variable 'x' is already declared in this scope
+18:17 class name 'A' cannot be used as a value
+19:20 class name 'A' cannot be used as a value

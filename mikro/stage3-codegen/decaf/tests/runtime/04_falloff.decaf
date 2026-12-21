@@ -1,0 +1,13 @@
+// Reaching the textual end of a non-void method without returning is a run-time
+// error with exit code 2.
+class Main {
+    static int classify(int value) {
+        if (value > 0) {
+            return 1;
+        }
+    }
+
+    static void main() {
+        int result = classify(0);
+    }
+}

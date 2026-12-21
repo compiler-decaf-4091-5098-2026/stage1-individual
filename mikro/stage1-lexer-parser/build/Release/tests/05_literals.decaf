@@ -1,0 +1,11 @@
+class A {
+    void f() {
+        int    i = 42;
+        bool   b = true;
+        bool   c = false;
+        string s = "hello\nworld";
+        char   ch = '\t';
+        string n = null;
+        return;
+    }
+}

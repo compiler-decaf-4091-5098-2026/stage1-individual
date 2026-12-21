@@ -1,0 +1,9 @@
+12:9 the left-hand side of an assignment must be a variable, a field or an array element
+13:9 the left-hand side of an assignment must be a variable, a field or an array element
+14:9 'this' cannot be used in a static method
+16:9 subscripted value has type int, which is not an array
+18:13 array index must have type int, got string
+19:9 cannot assign a value of type string to a location of type int
+21:9 static field 'sf' must be accessed through its class name
+22:9 instance field 'f' of class 'A' cannot be accessed through the class name
+24:17 static field 'sf' must be accessed through its class name

@@ -1,0 +1,15 @@
+import printf;
+
+// Constant expressions and dead branches must be simplified by -O.
+class Main {
+    static void main() {
+        int a = 1 + 2 * 3;          // 7
+        int b = 10 / 3;             // 3
+        int c = 7 % 4;              // 3
+        bool ok = (2 < 3) && !(4 == 4) || true;
+        if (false) printf("dead branch\n");
+        int n = 0;
+        while (false) n = n + 1;
+        printf("a=%d b=%d c=%d ok=%d n=%d\n", a, b, c, ok, n);
+    }
+}

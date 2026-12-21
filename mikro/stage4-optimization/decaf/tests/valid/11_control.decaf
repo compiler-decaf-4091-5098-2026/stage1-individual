@@ -1,0 +1,42 @@
+import printf;
+
+// Nested loops, break/continue targets, if/else chains and loop forms without a
+// condition.
+class Main {
+    static void main() {
+        int total = 0;
+        for (int i = 0; i < 3; i = i + 1) {
+            int j = 0;
+            while (j < 3) {
+                j = j + 1;
+                if (j == 2) continue;
+                if (j == 3) break;
+                total = total + i * 10 + j;
+            }
+        }
+        printf("total=%d\n", total);
+
+        int x = 5;
+        if (x < 0) {
+            printf("neg\n");
+        } else if (x == 0) {
+            printf("zero\n");
+        } else {
+            printf("pos\n");
+        }
+
+        int n = 0;
+        while (true) {
+            n = n + 1;
+            if (n == 4) break;
+        }
+        printf("n=%d\n", n);
+
+        int k = 0;
+        for (;;) {
+            k = k + 1;
+            if (k == 3) break;
+        }
+        printf("k=%d\n", k);
+    }
+}

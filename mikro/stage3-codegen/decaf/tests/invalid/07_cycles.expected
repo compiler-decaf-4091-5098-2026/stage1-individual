@@ -1,0 +1,2 @@
+2:1 cyclic inheritance: class 'A' is its own ancestor
+5:1 class 'Self' cannot extend itself

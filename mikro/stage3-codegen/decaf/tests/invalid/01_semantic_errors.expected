@@ -1,0 +1,17 @@
+1:1 program does not declare the entry point 'static void main()'
+4:9 field 'x' is already declared in class 'A'
+6:19 duplicate parameter name 'a' in method 'f'
+8:9 variable 'y' is already declared in this scope
+9:9 use of undeclared identifier 'z'
+10:9 the left-hand side of an assignment must be a variable, a field or an array element
+11:17 operand of '+' must have type int, got bool
+12:13 condition of 'if' must have type bool, got int
+13:16 condition of 'while' must have type bool, got int
+17:9 method 'g' must return a value of type int
+21:9 method 'h' has return type void and must not return a value
+22:9 'break' is only allowed inside a loop
+26:9 instance field 'x' cannot be used in a static method
+27:9 instance method 'f' cannot be called from a static method
+34:9 class 'A' has no method 'missing'
+35:9 cannot assign a value of type string to a location of type int
+36:29 array size must be greater than zero

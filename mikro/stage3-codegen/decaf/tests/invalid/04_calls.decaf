@@ -1,0 +1,29 @@
+import printf;
+
+// Method call errors.
+class A {
+    int id;
+
+    void none() { }
+    static int stat() { return 1; }
+    int inst() { return id; }
+    int add(int a, int b) { return a + b; }
+    int takesString(string s) { return 0; }
+    int takesInt(int v) { return v; }
+
+    static void main() {
+        A a = new A();
+        a.stat();                 // static method called on an object
+        A.inst();                 // instance method called on a class
+        a.missing();              // no such method
+        a.add(1);                 // too few arguments
+        a.add(1, 2, 3);           // too many arguments
+        a.add(1, true);           // wrong argument type
+        a.takesInt("text");       // string passed where int is expected
+        int x = a.none();         // void call used as a value
+        int y = printf;           // function used as a value
+        a(1);                     // a variable is not callable
+        int z = A();              // a class is not a method
+        A.unknownStatic();        // unknown static method
+    }
+}

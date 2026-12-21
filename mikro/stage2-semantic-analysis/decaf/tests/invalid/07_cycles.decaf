@@ -1,0 +1,9 @@
+// Inheritance cycles and impossible relations.
+class A extends B { }
+class B extends A { }
+
+class Self extends Self { }
+
+class Main {
+    static void main() { }
+}
