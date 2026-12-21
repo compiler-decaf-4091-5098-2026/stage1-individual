@@ -1,0 +1,25 @@
+import printf;
+
+void main() {
+    int i, limit, factor, a, b, scratch;
+    long total;
+    bool enabled;
+
+    limit = 12000000;
+    factor = 13;
+    enabled = true;
+    total = 0L;
+
+    for (i = 0; i < limit; i++) {
+        a = i * factor + (15 + 25);
+        b = i * factor + (15 + 25);
+        scratch = i + 12345;
+        if (enabled) {
+            total += long(a + b);
+        } else {
+            total -= long(b);
+        }
+    }
+
+    printf("%ld\n", total);
+}

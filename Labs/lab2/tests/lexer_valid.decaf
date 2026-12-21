@@ -1,0 +1,20 @@
+import print;
+
+void main() {
+    int number;
+    long bigNumber;
+    bool ready;
+
+    number = 42;
+    bigNumber = 0x2AL;
+    ready = true;
+
+    // Однострочный комментарий
+    /* Многострочный
+       комментарий */
+
+    if (ready && number >= 10) {
+        print("Hello\nWorld");
+        number++;
+    }
+}

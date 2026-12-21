@@ -1,0 +1,26 @@
+import printf;
+
+int numbers[10];
+
+void helper(int a) {
+}
+
+void main() {
+    int x;
+    long y;
+
+    x = 10;
+
+    helper(x);
+
+    printf("Hello, World!");
+    printf("Value: %d\n", x);
+
+    x = len(numbers);
+    y = long(x + 5);
+    x = int(y);
+
+    x = int(10L) + 5;
+
+    numbers[0] = x;
+}

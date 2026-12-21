@@ -1,0 +1,9 @@
+/build/
+__pycache__/
+*.pyc
+*.exe
+*.o
+*.obj
+*.tmp
+*.[dD][oO][cC][xX]
+*.[pP][dD][fF]

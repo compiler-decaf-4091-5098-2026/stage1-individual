@@ -1,0 +1,15 @@
+import print;
+
+int numbers[10];
+long counter;
+bool ready;
+
+void main() {
+    int x;
+    long values[5];
+    bool flag;
+}
+
+int sum(int a, int b) {
+    int result;
+}

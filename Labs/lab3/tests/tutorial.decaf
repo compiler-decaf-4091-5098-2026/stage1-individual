@@ -1,0 +1,19 @@
+import printf;
+
+void main() {
+    int a, copy, sum, repeat, unused;
+    bool show;
+
+    a = 2 + 3;
+    copy = a;
+    sum = copy * 2;
+    repeat = copy * 2;
+    unused = copy + 100;
+    show = true;
+
+    if (show) {
+        printf("Result: %d\n", sum + repeat);
+    } else {
+        printf("Never printed\n");
+    }
+}

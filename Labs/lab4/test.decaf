@@ -1,0 +1,7 @@
+void main() {
+    int x;
+    x = 10 @ 5;
+    x = 'AB';
+    x = '\q';
+    x = 20;
+}
