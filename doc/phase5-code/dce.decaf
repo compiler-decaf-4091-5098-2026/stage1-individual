@@ -1,0 +1,8 @@
+import printf;
+void main() {
+    int x;
+    int y;
+    x = 100;
+    y = 0;
+    printf("%d\n", x);
+}

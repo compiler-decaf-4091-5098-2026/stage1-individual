@@ -1,0 +1,8 @@
+import printf;
+void main() {
+    int x;
+    bool b;
+    x = 2 + 3 * 4;
+    b = 5 > 3;
+    if (b) { printf("%d\n", x); } else { printf("no\n"); }
+}

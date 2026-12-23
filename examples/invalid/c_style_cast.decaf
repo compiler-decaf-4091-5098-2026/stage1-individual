@@ -1,0 +1,6 @@
+// syntax error: casts are int(expr), not (int)expr
+void main() {
+    int x;
+    long y;
+    x = (int)y;
+}

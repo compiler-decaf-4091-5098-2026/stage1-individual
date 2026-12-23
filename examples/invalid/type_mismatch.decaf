@@ -1,0 +1,7 @@
+// semantic: assigning long to int, arith on mixed types, non-bool condition
+void main() {
+    int x;
+    x = 1L;
+    x = 1 + 2L;
+    if (1) { x = 0; }
+}

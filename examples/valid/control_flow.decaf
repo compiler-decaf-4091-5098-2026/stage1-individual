@@ -1,0 +1,39 @@
+// Bubble sort with for/while, break/continue, nested if/else.
+int data[8];
+
+void fill() {
+    int i;
+    for (i = 0; i < len(data); i += 1) {
+        data[i] = len(data) - i;
+    }
+}
+
+void sort() {
+    int i;
+    int j;
+    int tmp;
+    for (i = 0; i < len(data) - 1; i++) {
+        for (j = 0; j < len(data) - 1 - i; j++) {
+            if (data[j] > data[j + 1]) {
+                tmp = data[j];
+                data[j] = data[j + 1];
+                data[j + 1] = tmp;
+            }
+        }
+    }
+    i = 0;
+    while (true) {
+        i++;
+        if (i > 3) {
+            break;
+        } else {
+            continue;
+        }
+    }
+}
+
+void main() {
+    fill();
+    sort();
+    return;
+}

@@ -1,0 +1,7 @@
+// semantic: identifier declared twice in one scope (param vs top-level block)
+void f(int p) {
+    int p;
+}
+void main() {
+    f(1);
+}

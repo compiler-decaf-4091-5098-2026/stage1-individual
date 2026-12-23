@@ -1,0 +1,7 @@
+import printf;
+int diff(int a, int b, int c) {
+    return (a - b) * (b - c) + (a - c);
+}
+void main() {
+    printf("%d\n", diff(7, 3, 1));
+}

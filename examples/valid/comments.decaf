@@ -1,0 +1,12 @@
+// Comments of every kind are filtered by the scanner.
+/* block comment
+   spanning lines */
+import printf;
+int a; // trailing comment
+/* inline */ int b;
+
+void main() {
+    // comment markers below sit inside a string literal, not a comment
+    printf("not /* a comment */ here");
+    a = 1; /* c */ b = 2;
+}

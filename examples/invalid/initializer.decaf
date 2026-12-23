@@ -1,0 +1,4 @@
+// syntax error: Decaf has no initializers in declarations
+void main() {
+    int x = 0;
+}

@@ -1,0 +1,4 @@
+// semantic: program without void main()
+int f() {
+    return 1;
+}

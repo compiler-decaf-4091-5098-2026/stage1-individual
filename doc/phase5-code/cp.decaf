@@ -1,0 +1,8 @@
+import printf;
+void main() {
+    int a;
+    int b;
+    a = 11;
+    b = a;
+    if (b > 10) { printf("%d\n", b + a); } else { printf("0\n"); }
+}

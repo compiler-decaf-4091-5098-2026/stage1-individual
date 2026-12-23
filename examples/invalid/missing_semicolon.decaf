@@ -1,0 +1,5 @@
+// syntax error: no semicolon after the assignment
+void main() {
+    int x;
+    x = 5
+}

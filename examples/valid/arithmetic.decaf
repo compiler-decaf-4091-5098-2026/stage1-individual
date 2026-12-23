@@ -1,0 +1,26 @@
+// Globals, arrays, all expression forms: casts, len, unary minus,
+// precedence, compound assignments, ++/--.
+int g;
+int arr[10];
+
+int sum(int a, int b) {
+    return a + b;
+}
+
+void main() {
+    int x;
+    long big;
+    x = -5 * (3 % 2) + int(7L) + len(arr) + sum(1, 2);
+    big = long(x) * 1000000000L;
+    g += x;
+    g -= 2;
+    g *= 3;
+    g /= 1;
+    g %= 100;
+    g++;
+    g--;
+    arr[0] = g;
+    if (x == 5 && true || false) {
+        x = 'A' + 1;   // char literal is its ASCII code
+    }
+}

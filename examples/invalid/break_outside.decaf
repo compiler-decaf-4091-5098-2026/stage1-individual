@@ -1,0 +1,4 @@
+// semantic: break outside any loop
+void main() {
+    break;
+}

@@ -1,0 +1,5 @@
+// semantic: y is used without a declaration; exactly one message expected
+void main() {
+    int x;
+    x = y + 1;
+}

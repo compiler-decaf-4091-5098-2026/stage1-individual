@@ -1,0 +1,7 @@
+// two independent syntax errors; parser must report both and keep going
+void main() {
+    int ok;
+    x = ;
+    ok = 1;
+    y = 2 +;
+}
